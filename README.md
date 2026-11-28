@@ -2,21 +2,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101827,50:172554,100:2563EB&text=Abdalshakour%20Jalal&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=BUSINESS%20INFORMATION%20SYSTEMS%20%7C%20DEVELOPER&descAlignY=62&descSize=14" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0D1117,50:142B4A,100:2563EB&text=Abdalshakour%20Jalal&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=BUSINESS%20INFORMATION%20SYSTEMS%20%7C%20DEVELOPER&descAlignY=65&descSize=14" width="100%" />
 
 <br>
 
 ### Building Skills. Creating Projects. Growing Every Day.
 
-<p>
-  <a href="https://github.com/bdalshkwrjlal5-lang">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Front--End-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Goal-Full--Stack-0F766E?style=for-the-badge" />
-</p>
+<br>
+
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Focus-Front--End-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Goal-Full--Stack-0F766E?style=for-the-badge" />
 
 </div>
+
+---
 
 ---
 
