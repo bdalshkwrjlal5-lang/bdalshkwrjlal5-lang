@@ -1,140 +1,143 @@
-<div align="center">
+Abdalshakour Jalal
 
-# 👋 Hi, I'm Abdalshakour Jalal
+Business Information Systems Student | Aspiring Full Stack Developer
 
-### 🎓 Business Information Systems Student
+Welcome to my GitHub profile!
 
-### 💻 Beginner Front-End Developer | Aspiring Full Stack Developer
+I'm a Business Information Systems (BIS) student passionate about programming, technology, and continuous learning. Currently, I'm focusing on Front-End Development while building my knowledge of Back-End Development and Database Management.
 
-<p>
-  <a href="https://linkedin.com/in/abdalshakourjalal">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:bdalshkwrjlal5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-</div>
+I believe in learning through practice, building projects, and improving with every step.
 
 ---
 
-## 💫 About Me
+About Me
 
-🎓 I'm a **Business Information Systems (BIS) student** interested in Web Development and Technology.
-
-🌐 Currently learning **Front-End Development**, starting with HTML and CSS.
-
-💻 I learn by building practical projects and applying what I study.
-
-🚀 I've completed **18+ HTML projects** during my learning journey.
-
-📚 My approach is simple: **learn → practice → build → improve**.
-
-🎯 My long-term goal is to become a **Full Stack Developer**.
+- 🎓 Business Information Systems (BIS) Student.
+- 💻 Interested in Software Development and Data Technology.
+- 🌐 Currently focusing on Front-End Development.
+- 🧩 Practicing HTML and CSS through real projects.
+- 📚 Completed 18+ HTML practice projects.
+- 🗄️ Learning SQL Server and Database Management.
+- 🎯 Working towards becoming a Full Stack Developer.
 
 ---
 
-## 🧑‍💻 My Learning Journey
+Technical Skills
 
-```text
-HTML
-  ↓
-CSS
-  ↓
-JavaScript
-  ↓
 Front-End Development
-  ↓
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>- HTML5
+- CSS3
+
 Back-End Development
-  ↓
-Full Stack Development
-```
-
-> Currently focusing on **HTML & CSS** and building a strong foundation step by step.
-
----
-
-## 🛠️ Tech Stack
-
-### Currently Learning
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+  <img src="https://skillicons.dev/icons?i=cs" />
+</p>- C# Fundamentals
 
-### Learning Next
+Databases
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-Coming%20Next-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlserver" />
+</p>- SQL Server
+- SQL Fundamentals
+- Database Management
+
+Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+</p>- Git & GitHub
+- Visual Studio Code
+- Visual Studio
+- Microsoft Office
+
+---
+
+Currently Learning
+
+- JavaScript
+- Advanced CSS
+- Back-End Development
+- Database Design
+- Full Stack Development
+
+---
+
+Featured Projects
+
+1. Al-Mostaqbal Academy
+
+A multi-page website for a programming and technology academy.
+
+"View Project" (https://github.com/bdalshkwrjlal5-lang/Al-Mostaqbal-Academy)
+
+2. Quran Website
+
+A practical HTML project focused on Quran-related content.
+
+"View Project" (https://github.com/bdalshkwrjlal5-lang/Task-2-Html-Quran-website.)
+
+3. Electronics Store
+
+An HTML practice project for an electronics store.
+
+"View Project" (https://github.com/bdalshkwrjlal5-lang/Task-Electronics-Store)
+
+4. Login Page
+
+A practical web page development project.
+
+"View Project" (https://github.com/bdalshkwrjlal5-lang/Task-login-page)
+
+---
+
+GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bdalshkwrjlal5-lang&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bdalshkwrjlal5-lang&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p><p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bdalshkwrjlal5-lang&theme=github-dark-blue&hide_border=true" />
+</p>---
+
+My Learning Journey
+
+Front-End Development
+        |
+        v
+  HTML5 & CSS3
+        |
+        v
+    JavaScript
+        |
+        v
+Back-End Development
+        |
+        v
+       C#
+        |
+        v
+ Database Management
+        |
+        v
+    SQL Server
+        |
+        v
+  Full Stack Developer
+
+---
+
+My Philosophy
+
+«Learn with purpose. Build with practice. Improve with every project.»
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+  <br><br>
+  Always Learning | Always Building | Always Improving
 </p>
-
----
-
-## 🚀 Projects & Practice
-
-I've been using practical projects to turn what I learn into real pages and interfaces.
-
-### 📌 HTML Projects
-
-* Personal Profile Page
-* Electronics Store
-* Programming Academy Registration
-* Quran Website
-* Al-Mostaqbal Academy
-* And other HTML practice projects
-
-**18+ HTML projects completed during my learning journey.**
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=bdalshkwrjlal5-lang&show_icons=true&theme=github_dark&hide_border=true&count_private=false" />
-
-<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=bdalshkwrjlal5-lang&layout=compact&theme=github_dark&hide_border=true&count_private=false" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=bdalshkwrjlal5-lang&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
----
-
-## 📚 Currently Working On
-
-* Improving my HTML fundamentals
-* Learning CSS
-* Building more practical projects
-* Improving my understanding of web page structure and styling
-* Developing a strong foundation for my future Front-End journey
-
----
-
-## 🎯 Long-Term Goal
-
-> **From learning the fundamentals to building complete web applications — one step at a time.**
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-<a href="https://linkedin.com/in/abdalshakourjalal">
-  <img src="https://img.shields.io/badge/LinkedIn-Abdalshakour%20Jalal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:bdalshkwrjlal5@gmail.com">
-  <img src="https://img.shields.io/badge/Email-bdalshkwrjlal5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=bdalshkwrjlal5-lang&style=flat-square&color=0A66C2" />
-
-</div>
